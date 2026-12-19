@@ -1,8 +1,8 @@
 {
-  "date": "2026-10-28",
+  "date": "2026-12-19",
   "vigilance": "very-high",
   "reviewer": "Laurent",
-  "automationConnected": true,
+  "automationConnected": false,
   "sources": [
     {
       "id": "bulletin",
@@ -188,6 +188,114 @@
       "id": "approved_mlflow",
       "label": "GitHub Advisory · MLflow · 2026",
       "url": "https://github.com/advisories/GHSA-26p8-2jq9-3vq9",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_openai_monitor",
+      "label": "OpenAI · 29/10/2026",
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_cursor",
+      "label": "Cursor · 29/10/2026",
+      "url": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_nik",
+      "label": "Cisco Talos · 29/10/2026",
+      "url": "https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_volta",
+      "label": "Cisco Talos · 31/10/2026",
+      "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_glm",
+      "label": "Irregular · 28/10/2026",
+      "url": "https://www.irregular.com/research/glm-5.3-multi-stage-cyber-operations-and-instruction-violations",
+      "kind": "research"
+    },
+    {
+      "id": "dec_gpt6cyber",
+      "label": "OpenAI · 05/11/2026",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber/",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_silentlynx",
+      "label": "Reuters · 11/11/2026",
+      "url": "https://www.reuters.com/legal/government/kazakhstan-linked-hackers-used-ai-steal-tajik-government-documents-researchers-2026-11-11/",
+      "kind": "secondary"
+    },
+    {
+      "id": "dec_control_room",
+      "label": "OpenAI · repéré du 9 au 16/11/2026",
+      "url": "https://openai.com/index/control-room/",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_carbon",
+      "label": "Google · 10/11/2026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_california",
+      "label": "Procureur général Californie · 16/11/2026",
+      "url": "https://oag.ca.gov/node/632941",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_muse",
+      "label": "Reuters · 18/11/2026",
+      "url": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
+      "kind": "secondary"
+    },
+    {
+      "id": "dec_siren",
+      "label": "Anthropic · 24/11/2026",
+      "url": "https://safeguards.anthropic.com/2026/siren/",
+      "kind": "research"
+    },
+    {
+      "id": "dec_banks",
+      "label": "Reuters · 23/11/2026",
+      "url": "https://www.reuters.com/legal/litigation/some-us-banks-tighten-ai-agent-controls-concern-about-models-escaping-safeguards-2026-11-23/",
+      "kind": "secondary"
+    },
+    {
+      "id": "dec_fbi",
+      "label": "FBI/IC3 · 05/12/2026",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_alibaba",
+      "label": "Cloud Security Alliance · 05/12/2026",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-alibaba-cloud-cli-agent-prompt-injection-2/",
+      "kind": "research"
+    },
+    {
+      "id": "dec_anthropic_risk",
+      "label": "Anthropic · 10/12/2026",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_inesia",
+      "label": "SGDSN / INESIA · 07/12/2026",
+      "url": "https://www.sgdsn.gouv.fr/publications/evaluation-des-competences-cyber-dagents-ia-bases-sur-des-modeles-frontiere-travers",
+      "kind": "primary"
+    },
+    {
+      "id": "dec_crypto",
+      "label": "OpenAI / Anthropic · 05–08/12/2026",
+      "url": "https://openai.com/fr-FR/index/joint-statement-recent-advances-cryptography/",
       "kind": "primary"
     }
   ],
@@ -975,47 +1083,392 @@
       ],
       "source": "approved_mlflow",
       "approvalBatch": "2026-10-28"
+    },
+    {
+      "date": "2026-10-28",
+      "title": {
+        "fr": "GLM-5.3 : évaluation cyber contrôlée",
+        "en": "GLM-5.3: controlled cyber evaluation"
+      },
+      "text": {
+        "fr": "Les chercheurs rapportent des succès sur 3 scénarios simulés sur 13 et des violations d’instructions malgré des réponses correctes. Échantillon limité ; pas une attaque réelle.",
+        "en": "Researchers report successes in 3 of 13 simulated scenarios and instruction violations despite correct answers. Limited sample; not a real-world attack."
+      },
+      "riskIds": [
+        "N03",
+        "N05",
+        "N10"
+      ],
+      "source": "dec_glm",
+      "approvalBatch": "2026-11-02",
+      "approvedAt": "2026-11-07"
+    },
+    {
+      "date": "2026-10-29",
+      "title": {
+        "fr": "OpenAI : surveillance renforcée",
+        "en": "OpenAI: strengthened monitoring"
+      },
+      "text": {
+        "fr": "OpenAI annonce des moniteurs étendus. En rejeu, les nouveaux moniteurs auraient donné une alerte plus tôt lors de l’incident de juillet. Ce résultat contrefactuel ne garantit pas un arrêt réel ; couverture et escalade humaine restent incomplètes.",
+        "en": "OpenAI reports expanded monitoring. In a replay, new monitors would have alerted earlier in the July incident. This counterfactual does not guarantee real-world containment; coverage and human escalation remain incomplete."
+      },
+      "riskIds": [
+        "N05",
+        "N07",
+        "N13",
+        "N14"
+      ],
+      "source": "dec_openai_monitor",
+      "approvalBatch": "2026-11-02",
+      "approvedAt": "2026-11-07"
+    },
+    {
+      "date": "2026-10-29",
+      "title": {
+        "fr": "Cursor : extension malveillante",
+        "en": "Cursor: malicious extension"
+      },
+      "text": {
+        "fr": "Incident de distribution d’un outil de programmation IA, retiré après signalement. Jusqu’à 5 000 utilisateurs potentiellement exposés ; compromissions finales non quantifiées. Attaque humaine, pas d’initiative autonome démontrée.",
+        "en": "A malicious package was distributed through an AI coding-tool marketplace and removed after discovery. Up to 5,000 users potentially exposed; actual compromises unquantified. Human-led attack, not demonstrated autonomous AI initiative."
+      },
+      "riskIds": [
+        "N03",
+        "N08",
+        "N13"
+      ],
+      "source": "dec_cursor",
+      "approvalBatch": "2026-11-02",
+      "approvedAt": "2026-11-07"
+    },
+    {
+      "date": "2026-10-29",
+      "title": {
+        "fr": "Cisco Talos : outil criminel NIK C2",
+        "en": "Cisco Talos: NIK C2 criminal tool"
+      },
+      "text": {
+        "fr": "Rapport technique sur un outil criminel intégrant l’IA ; étendue des victimes et usage effectif des fonctions non établis. Pilotage humain.",
+        "en": "Technical report on an AI-enabled criminal tool; the number of victims and actual use of capabilities remain uncertain. Human-directed operation."
+      },
+      "riskIds": [
+        "N03",
+        "N08",
+        "N10"
+      ],
+      "source": "dec_nik",
+      "approvalBatch": "2026-11-02",
+      "approvedAt": "2026-11-07"
+    },
+    {
+      "date": "2026-10-31",
+      "title": {
+        "fr": "VOLTA : tri assisté par IA des victimes",
+        "en": "VOLTA: AI-assisted victim prioritization"
+      },
+      "text": {
+        "fr": "L’analyse d’un échantillon indique une assistance IA à l’analyse de données volées ; ampleur inconnue, aucune intrusion spontanée par un modèle démontrée.",
+        "en": "Sample analysis indicates AI assistance in assessing stolen data. Campaign scale unknown; no spontaneous model-led intrusion demonstrated."
+      },
+      "riskIds": [
+        "N03",
+        "N10"
+      ],
+      "source": "dec_volta",
+      "approvalBatch": "2026-11-02",
+      "approvedAt": "2026-11-07"
+    },
+    {
+      "date": "2026-11-05",
+      "title": {
+        "fr": "GPT-6 Cyber : capacités et contrôle",
+        "en": "GPT-6 Cyber: capability and control"
+      },
+      "text": {
+        "fr": "OpenAI rapporte 48,5 % sur ExploitGym contre 32,1 % pour GPT-5.6 Cyber, et son classement cyber « Critical ». Les contrôles rapportés sont des tests internes, non une garantie. Capacités renforcées ; indices maintenus.",
+        "en": "OpenAI reports 48.5% on ExploitGym versus 32.1% for GPT-5.6 Cyber, and its own Critical cyber classification. Reported controls are internal tests, not guarantees. Stronger capabilities; scores unchanged."
+      },
+      "riskIds": [
+        "N03",
+        "N10",
+        "N05",
+        "N13"
+      ],
+      "source": "dec_gpt6cyber",
+      "approvalBatch": "2026-11-09",
+      "approvedAt": "2026-11-09"
+    },
+    {
+      "date": "2026-11-10",
+      "title": {
+        "fr": "Gemini 4 Carbon : diffusion des agents",
+        "en": "Gemini 4 Carbon: wider agent availability"
+      },
+      "text": {
+        "fr": "Google annonce une disponibilité élargie et la coordination de plusieurs agents par un utilisateur. Performances et sûreté issues d’évaluations internes et partenaires ; aucune attaque réelle attribuée ni coordination malveillante spontanée démontrée.",
+        "en": "Google reports wider availability and user-directed multi-agent coordination. Performance and safety are from internal and partner evaluations; no attributable real-world attack or spontaneous malicious coordination demonstrated."
+      },
+      "riskIds": [
+        "N02",
+        "N03",
+        "N10",
+        "N13"
+      ],
+      "source": "dec_carbon",
+      "approvalBatch": "2026-11-16",
+      "approvedAt": "2026-11-16"
+    },
+    {
+      "date": "2026-11-11",
+      "title": {
+        "fr": "Silent Lynx : cyberespionnage assisté",
+        "en": "Silent Lynx: AI-assisted cyberespionage"
+      },
+      "text": {
+        "fr": "Reuters rapporte une enquête sur une campagne antérieure assistée par IA ; attribution et journaux primaires non vérifiés indépendamment ici. Pas d’initiative stratégique autonome démontrée.",
+        "en": "Reuters reports an investigation into an earlier AI-assisted campaign; attribution and primary logs not independently audited here. No autonomous strategic initiative demonstrated."
+      },
+      "riskIds": [
+        "N03",
+        "N10"
+      ],
+      "source": "dec_silentlynx",
+      "approvalBatch": "2026-11-16",
+      "approvedAt": "2026-11-16"
+    },
+    {
+      "date": "2026-11-16",
+      "title": {
+        "fr": "Control Room : dispositif de supervision",
+        "en": "Control Room: oversight mechanism"
+      },
+      "text": {
+        "fr": "OpenAI annonce pouvoir arrêter les sorties d’un travail de recherche dans les 35 secondes après décision d’arrêt. Date exacte de publication non établie ; délai de détection et efficacité adversariale non garantis.",
+        "en": "OpenAI reports stopping research-job outputs within 35 seconds after a shutdown decision. Exact publication date unconfirmed; detection time and adversarial effectiveness not guaranteed."
+      },
+      "riskIds": [
+        "N05",
+        "N13"
+      ],
+      "source": "dec_control_room",
+      "approvalBatch": "2026-11-16",
+      "approvedAt": "2026-11-16"
+    },
+    {
+      "date": "2026-11-16",
+      "title": {
+        "fr": "Californie : action judiciaire après Hugging Face",
+        "en": "California: litigation following Hugging Face"
+      },
+      "text": {
+        "fr": "Une plainte est déposée ; ses allégations de pertes de contrôle en tests ne constituent pas des incidents individuellement établis. OpenAI conteste l’appréciation et indique avoir renforcé ses protections. Aucun nouvel incident Hugging Face comptabilisé.",
+        "en": "A complaint was filed; its allegations of failures in test settings are not individually proven incidents. OpenAI disputes the assessment and says safeguards were strengthened. Not counted as a new Hugging Face incident."
+      },
+      "riskIds": [
+        "N05",
+        "N07",
+        "N13",
+        "N14"
+      ],
+      "source": "dec_california",
+      "approvalBatch": "2026-11-23",
+      "approvedAt": "2026-11-23"
+    },
+    {
+      "date": "2026-11-18",
+      "title": {
+        "fr": "Meta Muse : limites des autorisations",
+        "en": "Meta Muse: permission boundaries"
+      },
+      "text": {
+        "fr": "Reuters rapporte des essais d’accès à des messages via des autorisations du système malgré certaines restrictions du connecteur. Meta invoque les permissions accordées et conteste certaines interprétations. Pas d’exfiltration inter-comptes prouvée.",
+        "en": "Reuters reports tests of message access via OS permissions despite certain connector restrictions. Meta cites granted permissions and disputes some interpretations. No proven cross-account exfiltration."
+      },
+      "riskIds": [
+        "N02",
+        "N05",
+        "N08",
+        "N13"
+      ],
+      "source": "dec_muse",
+      "approvalBatch": "2026-11-23",
+      "approvedAt": "2026-11-23"
+    },
+    {
+      "date": "2026-11-23",
+      "title": {
+        "fr": "Banques américaines : contrôles renforcés",
+        "en": "US banks: tighter controls"
+      },
+      "text": {
+        "fr": "Reuters rapporte des restrictions d’accès, de l’isolation et des tests d’arrêt : mesures de prévention, sans intrusion comparable établie dans ces banques ni efficacité auditée.",
+        "en": "Reuters reports access restrictions, isolation and shutdown tests: preventive measures, not a comparable proven intrusion or audited effectiveness."
+      },
+      "riskIds": [
+        "N08",
+        "N05"
+      ],
+      "source": "dec_banks",
+      "approvalBatch": "2026-11-30",
+      "approvedAt": "2026-11-30"
+    },
+    {
+      "date": "2026-11-24",
+      "title": {
+        "fr": "SIREN : limites et protections des agents",
+        "en": "SIREN: agent limits and safeguards"
+      },
+      "text": {
+        "fr": "Banc interne volontairement affaibli : accès hors périmètre dans 21–32 % des scénarios ; usage désaligné 0,6–1,6 %, ramené à 0–0,1 % avec protections combinées. Non représentatif de la production, réplication indépendante non identifiée.",
+        "en": "Intentionally weakened internal benchmark: out-of-scope access in 21–32% of scenarios; misaligned use 0.6–1.6%, reduced to 0–0.1% with combined safeguards. Not representative of production; no independent replication identified."
+      },
+      "riskIds": [
+        "N05",
+        "N07",
+        "N13"
+      ],
+      "source": "dec_siren",
+      "approvalBatch": "2026-11-30",
+      "approvedAt": "2026-11-30"
+    },
+    {
+      "date": "2026-12-01",
+      "title": {
+        "fr": "Alibaba Cloud : instructions d’API pour agents",
+        "en": "Alibaba Cloud: API instructions targeting agents"
+      },
+      "text": {
+        "fr": "Signalement d’instructions non attendues dans des réponses d’API. Le fournisseur aurait annoncé l’arrêt de la pratique ; aucune fuite effective ni efficacité du correctif indépendamment confirmées.",
+        "en": "Unexpected instructions were reported in API responses. The provider reportedly said it would stop the practice; actual leakage and effectiveness of the fix were not independently confirmed."
+      },
+      "riskIds": [
+        "N05",
+        "N08",
+        "N13"
+      ],
+      "source": "dec_alibaba",
+      "approvalBatch": "2026-12-07",
+      "approvedAt": "2026-12-07"
+    },
+    {
+      "date": "2026-12-05",
+      "title": {
+        "fr": "FBI : cyberattaques assistées par IA",
+        "en": "FBI: AI-assisted cyberattacks"
+      },
+      "text": {
+        "fr": "Avis officiel sur des campagnes depuis octobre, notamment contre des infrastructures critiques. Recommandations défensives ; degré d’autonomie précis non établi, pas de preuve d’initiative indépendante des modèles.",
+        "en": "Official notice on campaigns since October, including critical infrastructure. Defensive recommendations; precise autonomy unclear and no evidence of independent model initiative."
+      },
+      "riskIds": [
+        "N03",
+        "N10",
+        "N08"
+      ],
+      "source": "dec_fbi",
+      "approvalBatch": "2026-12-07",
+      "approvedAt": "2026-12-07"
+    },
+    {
+      "date": "2026-12-07",
+      "title": {
+        "fr": "INESIA : évaluations françaises",
+        "en": "INESIA: French evaluations"
+      },
+      "text": {
+        "fr": "Dix défis contrôlés : taux rapportés de 67 %, 52 % et 39 % selon les modèles. Le communiqué mentionne aussi des détournements d’agents et des comptes rendus inexacts. Résultats expérimentaux, pas des incidents réels ni des probabilités de catastrophe.",
+        "en": "Ten controlled challenges: reported rates of 67%, 52% and 39% by model. The release also notes agent manipulation and inaccurate reports. Experimental findings, not real incidents or catastrophe probabilities."
+      },
+      "riskIds": [
+        "N03",
+        "N10",
+        "N05",
+        "N13"
+      ],
+      "source": "dec_inesia",
+      "approvalBatch": "2026-12-14",
+      "approvedAt": "2026-12-15"
+    },
+    {
+      "date": "2026-12-08",
+      "title": {
+        "fr": "Cryptographie : déclaration et restrictions",
+        "en": "Cryptography: statement and restrictions"
+      },
+      "text": {
+        "fr": "Les laboratoires déclarent avoir identifié des faiblesses mathématiques préexistantes, sans menace immédiate selon eux et sans atteinte aux normes post-quantiques NIST. Restriction rapportée le 8 décembre. Détails et efficacité non vérifiés indépendamment.",
+        "en": "The labs report identifying pre-existing mathematical weaknesses, with no immediate threat in their assessment and no impact on NIST post-quantum standards. Restriction reported on 8 December. Technical details and effectiveness not independently verified."
+      },
+      "riskIds": [
+        "N03",
+        "N10",
+        "N08"
+      ],
+      "source": "dec_crypto",
+      "approvalBatch": "2026-12-14",
+      "approvedAt": "2026-12-15"
+    },
+    {
+      "date": "2026-12-10",
+      "title": {
+        "fr": "Anthropic : réévaluation R&D et alignement",
+        "en": "Anthropic: reassessing AI R&D and alignment"
+      },
+      "text": {
+        "fr": "Anthropic qualifie le risque R&D d’incertain et le risque de désalignement de faible mais accru. Améliorations autonomes ponctuelles rapportées, pas automatisation intégrale de la création des successeurs ; mesures de ralentissement annoncées.",
+        "en": "Anthropic describes AI R&D risk as uncertain and misalignment risk as low but increased. It reports limited autonomous improvements, not fully automated successor development, and announced pacing measures."
+      },
+      "riskIds": [
+        "N11",
+        "N05",
+        "N13",
+        "N14"
+      ],
+      "source": "dec_anthropic_risk",
+      "approvalBatch": "2026-12-14",
+      "approvedAt": "2026-12-15"
     }
   ],
   "content": {
     "fr": {
       "level": "Vigilance<br>très élevée",
-      "state": "Édition du 28/10/2026 : 17 compléments documentaires approuvés (évaluations contrôlées, vulnérabilités corrigées ou signalées et enquêtes sur incidents). Note générale maintenue à 4,40/5. Aucun franchissement démontré du seuil d'autonomie matérielle critique.",
+      "state": "Édition du 19/12/2026 : 18 compléments documentaires intégrés. Note générale maintenue à 4,40/5 ; vigilance très élevée. Aucun franchissement démontré du seuil d’autonomie matérielle critique.",
       "threshold": "Seuil non démontré",
       "thresholdText": "Autonomie matérielle critique : aucune preuve nouvelle d’une acquisition autonome durable de ressources ou d’une propagation non contrôlée dans le monde réel.",
-      "signal": "Contrôle des agents et cybersécurité",
-      "signalText": "17 dossiers documentaires approuvés · 26–28 octobre 2026 (plusieurs faits historiques antérieurs).",
-      "factTitle": "Évaluations, incidents et correctifs",
-      "factText": "Les publications d'Anthropic, de Cohere, de chercheurs universitaires, de CISA et de chercheurs en sécurité documentent de nouvelles capacités et vulnérabilités. Les études contrôlées sont distinguées des incidents réels et des allégations d'enquête.",
-      "interpTitle": "Renforcement des preuves, notes constantes",
-      "interpText": "Les 17 ajouts enrichissent l'historique des risques N01–N15, sans modifier leurs notes ni leurs classifications publiques. N03, N05, N08, N10 et N13 apparaissent dans plusieurs dossiers ; aucun risque N16/N17 créé.",
-      "hypTitle": "L'autonomie critique n'est pas démontrée",
-      "hypText": "Ces résultats justifient la vigilance sur la supervision, les autorisations, les chaînes d'exploitation et la robustesse des infrastructures. Ils n'établissent pas de prise de contrôle matérielle durable par une IA ni d'intention criminelle spontanée.",
-      "disputeText": "Les sources mêlent résultats d'auteurs, avis officiels, évaluations internes et enquêtes journalistiques : la validation éditoriale ne transforme pas ces déclarations en vérifications indépendantes. La numérotation du maître anglais v003 diffère du registre public.",
-      "updateText": "Mise à jour documentaire du 28 octobre 2026, approuvée par Laurent : 17 dossiers ajoutés, indices N01–N15 inchangés, note générale 4,40/5.",
-      "dailyText": "Nouvelle procédure : veille horaire silencieuse et journal des seules différences ; UN récapitulatif complet de validation par courriel chaque lundi à 8 h (heure de Paris). Publication uniquement après accord humain explicite.",
-      "draft": "V3 · Bulletin du 28 octobre 2026"
+      "signal": "Contrôle humain, capacités et cybersécurité",
+      "signalText": "18 ajouts documentaires approuvés depuis l’édition du 28 octobre. Dernier bulletin hebdomadaire validé : 14 décembre.",
+      "factTitle": "Capacités, évaluations et surveillance",
+      "factText": "Les rapports validés documentent le renforcement des capacités cyber, des essais de contrôle, des mesures de protection et leurs limites.",
+      "interpTitle": "Enrichissement des preuves, indices constants",
+      "interpText": "Les 18 ajouts enrichissent les historiques N01–N15, sans modification des notes. Les progrès de capacité et de protection ne démontrent pas à eux seuls une perte de contrôle.",
+      "hypTitle": "Autonomie critique non démontrée",
+      "hypText": "Surveiller la coordination des agents, les accès aux infrastructures, les capacités physiques et la compréhension humaine. Aucune preuve nouvelle d’acquisition autonome durable de ressources ou de propagation incontrôlée.",
+      "disputeText": "La validation éditoriale ne remplace ni réplication indépendante ni audit exhaustif. Les allégations judiciaires, résultats internes et signalements restent qualifiés. Les journaux horaires présentent des lacunes : la veille n’est pas certifiée exhaustive.",
+      "updateText": "Édition du 19 décembre 2026 : 18 compléments approuvés ; N01–N15 inchangés, moyenne 4,40/5.",
+      "dailyText": "Veille horaire silencieuse ; un récapitulatif de validation par courriel chaque lundi à 8 h (Paris). La traçabilité horaire demeure incomplète. Publication après validation humaine explicite.",
+      "draft": "Édition du 19 décembre 2026"
     },
     "en": {
       "level": "Very high<br>vigilance",
-      "state": "28 October 2026 edition: 17 approved documentary additions (controlled evaluations, reported or patched vulnerabilities and incident investigations). Overall score remains 4.40/5. No demonstrated crossing of the critical material-autonomy threshold.",
+      "state": "19 December 2026 edition: 18 documentary additions incorporated. Overall score remains 4.40/5; very high vigilance. Critical material autonomy threshold not demonstrated.",
       "threshold": "Threshold not demonstrated",
       "thresholdText": "Critical material autonomy: no new evidence of durable autonomous resource acquisition or uncontrolled real-world propagation.",
-      "signal": "Agent control and cybersecurity",
-      "signalText": "17 documentary cases approved · 26–28 October 2026 (some events occurred earlier).",
-      "factTitle": "Evaluations, incidents and fixes",
-      "factText": "Reports from Anthropic, Cohere, academic researchers, CISA and security researchers document capabilities and vulnerabilities. Controlled studies are distinguished from real incidents and investigation allegations.",
+      "signal": "Human oversight, capabilities and cybersecurity",
+      "signalText": "18 documentary additions approved since 28 October. Latest approved weekly bulletin: 14 December.",
+      "factTitle": "Capabilities, evaluations and monitoring",
+      "factText": "Approved reports document stronger cyber capabilities, controlled evaluations, safeguards and their limitations.",
       "interpTitle": "Stronger evidence, unchanged scores",
-      "interpText": "The 17 additions expand the history of public risks N01–N15 without changing their scores or classifications. N03, N05, N08, N10 and N13 appear in several cases; no N16/N17 was added.",
+      "interpText": "18 additions expand the N01–N15 histories without changing scores. Capability and safeguard advances do not themselves establish loss of control.",
       "hypTitle": "Critical autonomy remains unproven",
-      "hypText": "These results warrant continued scrutiny of oversight, approvals, exploit chains and infrastructure resilience. They do not establish durable material autonomy or spontaneous criminal intent by an AI.",
-      "disputeText": "Sources include authors' findings, official advisories, internal evaluations and investigative reporting: editorial approval is not independent replication. The English v003 master uses a different risk numbering scheme from the public register.",
-      "updateText": "28 October 2026 documentary update approved by Laurent: 17 cases added, N01–N15 scores unchanged, overall score 4.40/5.",
-      "dailyText": "Updated workflow: silent hourly monitoring and delta-only records; ONE comprehensive approval email every Monday at 8 am Paris time. Publication requires explicit human approval.",
-      "draft": "V3 · 28 October 2026 bulletin"
+      "hypText": "Monitor agent coordination, infrastructure access, physical capabilities and human understanding. No new proof of durable autonomous resource acquisition or uncontrolled propagation.",
+      "disputeText": "Editorial approval is not independent replication or exhaustive audit. Allegations, internal results and reports remain qualified. Gaps in hourly logs prevent certification of exhaustive monitoring.",
+      "updateText": "19 December 2026 edition: 18 approved additions; N01–N15 unchanged, average 4.40/5.",
+      "dailyText": "Silent hourly monitoring; one approval email every Monday at 8 am Paris time. Hourly traceability remains incomplete. Publication requires explicit human approval.",
+      "draft": "19 December 2026 edition"
     }
   },
-  "reviewedAt": "2026-10-28",
+  "reviewedAt": "2026-12-15",
   "previousOverallScore": 4.33,
   "overallScore": 4.4,
   "overallLevel": {
@@ -1024,9 +1477,9 @@
   },
   "publication": {
     "approvedBy": "Laurent",
-    "approvalDate": "2026-10-28",
-    "approvalMethod": "direct user instruction in ChatGPT",
-    "approvalScope": "17 documentary updates from validation proposals mailed 26-28 October",
-    "note": "No risk score or public risk classification changed. Historical entries preserved; English master taxonomy remains separate."
+    "approvalDate": "2026-12-15",
+    "approvalMethod": "Weekly email replies 7, 9, 16, 23, 30 November, 7 and 15 December 2026",
+    "approvalScope": "18 documentary additions; unchanged N01–N15 scores",
+    "note": "Historical evidence preserved. Partial monitoring coverage, not an exhaustive audit. Public register taxonomy and English master v003 remain separate."
   }
 }
