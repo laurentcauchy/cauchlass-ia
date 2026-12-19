@@ -49,4 +49,16 @@
 /* Approved incident history within each risk file — 28 Oct 2026 */
 .risk-history{margin-top:24px;padding-top:16px;border-top:1px solid var(--line)}.risk-history h4{font-size:16px;margin:0 0 12px}.risk-history ul{list-style:none;padding:0;margin:0}.risk-history li{border-left:2px solid var(--line);padding:10px 0 12px 14px;margin-bottom:10px}.risk-history time{display:block;font-size:12px;color:var(--muted)}.risk-history strong{display:block;margin:4px 0}.risk-history p{font-size:14px;margin:5px 0}.risk-history a{overflow-wrap:anywhere}
 
-.brand .header-edition{font-size:13px;font-weight:700;color:var(--ink);margin-top:5px;line-height:1.35;white-space:normal;letter-spacing:0}.brand{min-width:0}.brand>span{min-width:0}@media(max-width:440px){header .brand{gap:9px;white-space:normal;flex:1}.brand .header-edition{font-size:12px}.brand small{overflow-wrap:anywhere}}
+/* Edition date under the share icon; preserve the original mobile language position. */
+.header-share-group{display:flex;flex-direction:column;align-items:center;gap:6px;flex-shrink:0}
+.header-edition{display:block;color:var(--ink);font-size:12px;line-height:1.35;white-space:nowrap;letter-spacing:0;font-weight:600}
+@media(max-width:700px){
+  header{display:grid;grid-template-columns:minmax(0,1fr) 44px;grid-template-rows:auto auto auto;gap:15px;align-items:center}
+  header .brand{grid-column:1;grid-row:1;margin:0;min-width:0}
+  header .header-share-group{display:contents}
+  header .site-share{grid-column:2;grid-row:1;justify-self:end}
+  header .language-switch{grid-column:1;grid-row:2;justify-self:start}
+  header .header-edition{grid-column:1/-1;grid-row:2;justify-self:end;align-self:center;text-align:right;font-size:13px;pointer-events:none}
+  header nav{grid-column:1/-1;grid-row:3;order:initial;width:100%;margin:0}
+}
+@media(max-width:365px){header .brand{gap:8px;font-size:16px}header .brand small{font-size:11px;white-space:normal}}
