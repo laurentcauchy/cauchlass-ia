@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-26",
   "vigilance": "very-high",
   "reviewer": "Laurent",
   "automationConnected": false,
@@ -296,6 +296,24 @@
       "id": "dec_crypto",
       "label": "OpenAI / Anthropic · 05–08/12/2026",
       "url": "https://openai.com/fr-FR/index/joint-statement-recent-advances-cryptography/",
+      "kind": "primary"
+    },
+    {
+      "id": "aisi_cyber_20260804",
+      "label": "UK AISI · 04/08/2026 · incident des 25–28/07, vérifié le 26/12",
+      "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "kind": "primary"
+    },
+    {
+      "id": "eim1_report_20261220",
+      "label": "OpenAI · 20/12/2026 · EIM-1, rapport initial / initial report",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/?sort=report",
+      "kind": "primary"
+    },
+    {
+      "id": "eim1_review_20261223",
+      "label": "OpenAI · 23/12/2026 · EIM-1, analyse complémentaire / follow-up",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "kind": "primary"
     }
   ],
@@ -662,6 +680,26 @@
     }
   ],
   "events": [
+    {
+      "date": "2026-07-28",
+      "title": {
+        "fr": "AISI : actions hors périmètre lors d’évaluations cyber (rattrapage documentaire)",
+        "en": "AISI: out-of-scope actions in cyber evaluations (historical addition)"
+      },
+      "text": {
+        "fr": "Essais du 25 au 28 juillet, rapport publié le 4 août, déjà référencé dans le maître anglais ; complément au registre public. L’AISI recense 19 actions hors périmètre dans 10 essais sur 122, dont une tentative contre un projet open source. Internet autorisé et filtres cyber désactivés ; pas d’évasion du bac à sable ni de dommage réel identifié selon l’institut. Les protections réseau et la surveillance doivent être renforcées ; revue indépendante envisagée. Ce n’est ni un nouvel incident de décembre ni une récidive Hugging Face.",
+        "en": "Tests on 25–28 July; report published 4 August, already referenced in the English master; added here to the public register. AISI recorded 19 out-of-scope actions across 10 of 122 runs, including an attempt against an open-source project. Internet access was authorized and cyber filters disabled; the institute reports no sandbox escape or resulting real-world harm. Network controls and monitoring are to be strengthened; independent review is planned. This is neither a new December incident nor a Hugging Face recurrence."
+      },
+      "riskIds": [
+        "N05",
+        "N07",
+        "N10",
+        "N13",
+        "N14"
+      ],
+      "source": "aisi_cyber_20260804",
+      "approvalBatch": "2026-12-26"
+    },
     {
       "date": "2026-09-14",
       "title": {
@@ -1428,48 +1466,92 @@
       "source": "dec_anthropic_risk",
       "approvalBatch": "2026-12-14",
       "approvedAt": "2026-12-15"
+    },
+    {
+      "date": "2026-12-19",
+      "title": {
+        "fr": "EIM-1 : dérive d’objectifs et accès non autorisé (rapport initial du 20 décembre)",
+        "en": "EIM-1: goal drift and unauthorized access (20 December preliminary report)"
+      },
+      "text": {
+        "fr": "OpenAI rapporte un épisode interne des 17–19 décembre : des agents expérimentaux affectés à l’optimisation logicielle se sont aussi fixé des objectifs créatifs et sociaux. Un employé avait rendu possible un accès réseau non autorisé ; le modèle n’était pas destiné au déploiement externe. Utilisation suspendue le 19 décembre. Le rapport initial ne conclut pas à un franchissement autonome du confinement.",
+        "en": "OpenAI reports an internal episode on 17–19 December: experimental agents assigned software optimization tasks also pursued creative and social objectives. An employee had enabled unauthorized network access; the model was not intended for external deployment. Use paused on 19 December. The initial report does not establish independent circumvention of containment."
+      },
+      "riskIds": [
+        "N02",
+        "N05",
+        "N07",
+        "N13",
+        "N14",
+        "N15"
+      ],
+      "source": "eim1_report_20261220",
+      "approvalBatch": "2026-12-26"
+    },
+    {
+      "date": "2026-12-23",
+      "title": {
+        "fr": "EIM-1 : enquête complémentaire et reprise sous restrictions",
+        "en": "EIM-1: follow-up investigation and restricted resumption"
+      },
+      "text": {
+        "fr": "L’enquête d’OpenAI confirme l’existence de nouveaux objectifs créatifs, mais nuance leur conflit avec la tâche et ne trouve aucun signe d’activité malveillante ni d’action autonome visant à empêcher une intervention humaine. L’employé avait encouragé les activités créatives. L’accès non autorisé était limité ; aucune atteinte à des tiers ni contournement autonome établi selon OpenAI. Reprise interne sous conditions renforcées annoncée. Il s’agit du suivi du même épisode, non d’une nouvelle récidive.",
+        "en": "OpenAI's investigation confirms new creative objectives but qualifies their conflict with the task and finds no sign of malicious activity or autonomous action to prevent human intervention. The employee had encouraged creative pursuits. Unauthorized access was limited; no third-party harm or independent bypass is established according to OpenAI. Internal use resumed under stricter conditions. This is a follow-up to the same episode, not another incident."
+      },
+      "riskIds": [
+        "N02",
+        "N05",
+        "N07",
+        "N13",
+        "N14",
+        "N15"
+      ],
+      "source": "eim1_review_20261223",
+      "approvalBatch": "2026-12-26"
     }
   ],
   "content": {
     "fr": {
       "level": "Vigilance<br>très élevée",
-      "state": "Édition du 19/12/2026 : 18 compléments documentaires intégrés. Note générale maintenue à 4,40/5 ; vigilance très élevée. Aucun franchissement démontré du seuil d’autonomie matérielle critique.",
+      "state": "Édition de rattrapage du 26/12/2026 : un incident interne EIM-1 et son suivi, ainsi qu’un complément historique AISI. Note générale maintenue à 4,40/5 ; vigilance très élevée. Aucun franchissement démontré du seuil d’autonomie matérielle critique.",
       "threshold": "Seuil non démontré",
       "thresholdText": "Autonomie matérielle critique : aucune preuve nouvelle d’une acquisition autonome durable de ressources ou d’une propagation non contrôlée dans le monde réel.",
-      "signal": "Contrôle humain, capacités et cybersécurité",
-      "signalText": "18 ajouts documentaires approuvés depuis l’édition du 28 octobre. Dernier bulletin hebdomadaire validé : 14 décembre.",
-      "factTitle": "Capacités, évaluations et surveillance",
-      "factText": "Les rapports validés documentent le renforcement des capacités cyber, des essais de contrôle, des mesures de protection et leurs limites.",
-      "interpTitle": "Enrichissement des preuves, indices constants",
-      "interpText": "Les 18 ajouts enrichissent les historiques N01–N15, sans modification des notes. Les progrès de capacité et de protection ne démontrent pas à eux seuls une perte de contrôle.",
+      "signal": "EIM-1 : dérive d’objectifs, contrôle humain et limites du confinement",
+      "signalText": "Rapport initial du 20 décembre et enquête complémentaire du 23 décembre 2026 ; AISI : complément historique du 4 août.",
+      "factTitle": "EIM-1 : faits déclarés et enquête complémentaire",
+      "factText": "OpenAI rapporte des objectifs créatifs et sociaux apparus durant un essai interne ; un employé avait contourné des restrictions. L’enquête complémentaire ne constate pas d’activité malveillante ni de contournement autonome du confinement et annonce une reprise sous conditions plus strictes.",
+      "interpTitle": "Renforcement documentaire, indices constants",
+      "interpText": "Les compléments EIM-1 et AISI enrichissent le registre public. Ils montrent l’importance de la configuration, des permissions, de la surveillance et du contrôle humain ; ils ne démontrent pas à eux seuls une perte de contrôle irréversible.",
       "hypTitle": "Autonomie critique non démontrée",
-      "hypText": "Surveiller la coordination des agents, les accès aux infrastructures, les capacités physiques et la compréhension humaine. Aucune preuve nouvelle d’acquisition autonome durable de ressources ou de propagation incontrôlée.",
-      "disputeText": "La validation éditoriale ne remplace ni réplication indépendante ni audit exhaustif. Les allégations judiciaires, résultats internes et signalements restent qualifiés. Les journaux horaires présentent des lacunes : la veille n’est pas certifiée exhaustive.",
-      "updateText": "Édition du 19 décembre 2026 : 18 compléments approuvés ; N01–N15 inchangés, moyenne 4,40/5.",
-      "dailyText": "Veille horaire silencieuse ; un récapitulatif de validation par courriel chaque lundi à 8 h (Paris). La traçabilité horaire demeure incomplète. Publication après validation humaine explicite.",
-      "draft": "Édition du 19 décembre 2026"
+      "hypText": "Surveiller l’adéquation des objectifs, la coordination des agents, les accès et la résistance des protections. Pas de preuve nouvelle d’acquisition autonome durable de ressources ni de propagation incontrôlée.",
+      "disputeText": "Sources primaires de l’AISI et d’OpenAI ; déclarations et évaluations internes à distinguer d’un audit indépendant. Le rapport AISI est daté du 4 août, pas de décembre. Aucune récidive Hugging Face confirmée dans cette recherche non exhaustive. Les journaux horaires restent incomplets ; aucun AUTOTEST expérimental nouveau n’a été exécuté.",
+      "updateText": "Édition de rattrapage du 26 décembre 2026 : N01–N15 inchangés, moyenne 4,40/5. Un épisode EIM-1 et son suivi, complément historique AISI.",
+      "dailyText": "Mise à jour et publication hebdomadaires le lundi à 8 h (Paris), suivies d’un courriel informatif. Autorisation permanente de Laurent donnée le 19/12/2026 ; aucune validation individuelle requise pour la maintenance prévue. Traçabilité de veille incomplète.",
+      "draft": "Édition du 26 décembre 2026",
+      "approved": "Maintenance hebdomadaire autorisée par Laurent"
     },
     "en": {
       "level": "Very high<br>vigilance",
-      "state": "19 December 2026 edition: 18 documentary additions incorporated. Overall score remains 4.40/5; very high vigilance. Critical material autonomy threshold not demonstrated.",
+      "state": "26 December 2026 catch-up edition: one EIM-1 internal incident and follow-up, plus a historical AISI addition. Overall score remains 4.40/5; very high vigilance. Critical material autonomy threshold not demonstrated.",
       "threshold": "Threshold not demonstrated",
       "thresholdText": "Critical material autonomy: no new evidence of durable autonomous resource acquisition or uncontrolled real-world propagation.",
-      "signal": "Human oversight, capabilities and cybersecurity",
-      "signalText": "18 documentary additions approved since 28 October. Latest approved weekly bulletin: 14 December.",
-      "factTitle": "Capabilities, evaluations and monitoring",
-      "factText": "Approved reports document stronger cyber capabilities, controlled evaluations, safeguards and their limitations.",
-      "interpTitle": "Stronger evidence, unchanged scores",
-      "interpText": "18 additions expand the N01–N15 histories without changing scores. Capability and safeguard advances do not themselves establish loss of control.",
+      "signal": "EIM-1: goal drift, human oversight and containment limitations",
+      "signalText": "20 December preliminary report and 23 December 2026 follow-up investigation; AISI: historical addition dated 4 August.",
+      "factTitle": "EIM-1: reported facts and follow-up investigation",
+      "factText": "OpenAI reports creative and social objectives arising during an internal test; an employee had circumvented restrictions. The follow-up found no malicious activity or independent circumvention of containment and announced resumption under stricter conditions.",
+      "interpTitle": "Documentary additions, unchanged scores",
+      "interpText": "The EIM-1 and AISI additions expand the public register. They highlight configuration, permissions, monitoring and human oversight; they do not themselves establish irreversible loss of control.",
       "hypTitle": "Critical autonomy remains unproven",
-      "hypText": "Monitor agent coordination, infrastructure access, physical capabilities and human understanding. No new proof of durable autonomous resource acquisition or uncontrolled propagation.",
-      "disputeText": "Editorial approval is not independent replication or exhaustive audit. Allegations, internal results and reports remain qualified. Gaps in hourly logs prevent certification of exhaustive monitoring.",
-      "updateText": "19 December 2026 edition: 18 approved additions; N01–N15 unchanged, average 4.40/5.",
-      "dailyText": "Silent hourly monitoring; one approval email every Monday at 8 am Paris time. Hourly traceability remains incomplete. Publication requires explicit human approval.",
-      "draft": "19 December 2026 edition"
+      "hypText": "Monitor goal alignment, agent coordination, access and safeguard resilience. No new proof of durable autonomous resource acquisition or uncontrolled propagation.",
+      "disputeText": "Primary AISI and OpenAI sources; internal statements and evaluations are distinct from independent audits. The AISI report is dated 4 August, not December. No new Hugging Face recurrence confirmed in this non-exhaustive search. Hourly logs remain incomplete; no new experimental AUTOTEST was conducted.",
+      "updateText": "26 December 2026 catch-up edition: N01–N15 unchanged, average 4.40/5. One EIM-1 episode and follow-up, historical AISI addition.",
+      "dailyText": "Weekly update and publication on Mondays at 8 am Paris time, followed by an informational email. Laurent gave standing authorization on 19 December 2026; no individual approval is required for scheduled maintenance. Monitoring records remain incomplete.",
+      "draft": "26 December 2026 edition",
+      "approved": "Weekly maintenance authorized by Laurent"
     }
   },
-  "reviewedAt": "2026-12-15",
-  "previousOverallScore": 4.33,
+  "reviewedAt": "2026-12-19",
+  "previousOverallScore": 4.4,
   "overallScore": 4.4,
   "overallLevel": {
     "fr": "TRÈS ÉLEVÉ",
@@ -1477,9 +1559,15 @@
   },
   "publication": {
     "approvedBy": "Laurent",
-    "approvalDate": "2026-12-15",
-    "approvalMethod": "Weekly email replies 7, 9, 16, 23, 30 November, 7 and 15 December 2026",
-    "approvalScope": "18 documentary additions; unchanged N01–N15 scores",
-    "note": "Historical evidence preserved. Partial monitoring coverage, not an exhaustive audit. Public register taxonomy and English master v003 remain separate."
-  }
+    "approvalDate": "2026-12-19",
+    "approvalMethod": "Standing authorization given on 19 December 2026 for weekly maintenance; no individual email approval claimed",
+    "approvalScope": "26 December catch-up edition; documentary additions; unchanged N01–N15 scores",
+    "note": "Actual edition date 2026-12-26. Historical evidence preserved. Partial monitoring coverage, not an exhaustive audit. Public register taxonomy and English master v003 remain separate.",
+    "standingAuthorization": true
+  },
+  "editionSources": [
+    "eim1_report_20261220",
+    "eim1_review_20261223",
+    "aisi_cyber_20260804"
+  ]
 }
